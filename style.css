@@ -1,0 +1,28 @@
+.carousel-item img{
+height:90vh;
+object-fit:cover;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:linear-gradient(to bottom,#e6e9f0,#eef1f5);
+    padding-top:80px;
+}
+
+.navbar{
+box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+
+.card{
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.form-control{
+border-radius:10px;
+}
